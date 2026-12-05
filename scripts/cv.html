@@ -1,0 +1,142 @@
+<!doctype html>
+<!-- Source of public/Hycinth-Godswill-CV.pdf. After editing, regenerate with:
+     "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless --no-pdf-header-footer --print-to-pdf=public\Hycinth-Godswill-CV.pdf scripts\cv.html -->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<title>Hycinth God'swill — CV</title>
+<style>
+  @font-face { font-family: Newsreader; src: url(../node_modules/@fontsource-variable/newsreader/files/newsreader-latin-wght-normal.woff2) format("woff2"); font-weight: 200 800; }
+  @font-face { font-family: Geist; src: url(../node_modules/@fontsource-variable/geist/files/geist-latin-wght-normal.woff2) format("woff2"); font-weight: 100 900; }
+  @page { size: A4; margin: 14mm 16mm; }
+  :root { --ink: #1b1915; --ink-2: #5c574e; --line: #d9d3c7; --accent: #1d6b44; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font: 9.6pt/1.45 Geist, system-ui, sans-serif; color: var(--ink); }
+  a { color: inherit; text-decoration: none; }
+  h1 { font: 400 26pt/1 Newsreader, Georgia, serif; letter-spacing: -0.01em; }
+  .role { margin-top: 4pt; font-size: 10.5pt; color: var(--accent); }
+  .contact { margin-top: 7pt; display: flex; flex-wrap: wrap; gap: 2pt 14pt; color: var(--ink-2); font-size: 9pt; }
+  h2 { font: 400 13pt/1.2 Newsreader, Georgia, serif; margin: 15pt 0 6pt; padding-bottom: 3pt; border-bottom: 0.6pt solid var(--line); break-after: avoid; }
+  .summary { color: var(--ink-2); max-width: 165mm; }
+  .item { break-inside: avoid; margin-bottom: 9pt; }
+  .item-head { display: flex; justify-content: space-between; gap: 12pt; align-items: baseline; }
+  .item-title { font-weight: 600; }
+  .when { color: var(--ink-2); font-size: 8.8pt; white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .org { color: var(--ink-2); }
+  ul { margin-top: 3pt; padding-left: 11pt; }
+  li { margin-top: 1.5pt; }
+  li::marker { color: var(--ink-2); }
+  .stack { margin-top: 2pt; color: var(--ink-2); font-size: 8.8pt; }
+  .skills { display: grid; grid-template-columns: 30mm 1fr; gap: 3pt 10pt; }
+  .skills dt { color: var(--ink-2); }
+</style>
+</head>
+<body>
+  <header>
+    <h1>Hycinth God'swill</h1>
+    <p class="role">Software Engineer · Fullstack &amp; ERP Integration</p>
+    <p class="contact">
+      <span>Lagos, Nigeria</span>
+      <a href="mailto:ghycinth10@gmail.com">ghycinth10@gmail.com</a>
+      <a href="https://wa.me/2348125746595">+234 812 574 6595</a>
+      <a href="https://www.linkedin.com/in/god-swill-hycinth-66387523b/">linkedin.com/in/god-swill-hycinth</a>
+      <a href="https://github.com/godswill9">github.com/godswill9</a>
+    </p>
+  </header>
+
+  <h2>Profile</h2>
+  <p class="summary">
+    Software engineer with 4+ years building production systems across the stack. I build the systems that connect
+    businesses' ERPs to banks, tax authorities and the tools they run on: e-invoicing compliance, payment integrations,
+    multi-tenant SaaS and AI-powered automation. Sage X3 Certified Developer. I care about systems that are reliable
+    in production, not just in demos.
+  </p>
+
+  <h2>Experience</h2>
+  <div class="item">
+    <div class="item-head">
+      <p><span class="item-title">Business Solution Developer</span> <span class="org">· Domain Plus International Limited, Lagos</span></p>
+      <p class="when">Aug 2025 – Present</p>
+    </div>
+    <ul>
+      <li>Work in a development team delivering ERP customisations, integrations and middleware for enterprise clients.</li>
+      <li>Built e-invoicing integrations connecting Sage X3 and ERPNext to Nigeria's national e-invoicing system (NRS).</li>
+      <li>Delivered a white-labeled ERP/CRM/HRM suite for a national telecom operator.</li>
+      <li>Built secure payment integration middleware that posts customer payments into an enterprise client's Oracle Fusion system.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head">
+      <p><span class="item-title">Freelance Fullstack Developer &amp; AI Automation</span> <span class="org">· Self-employed / Upwork, Remote</span></p>
+      <p class="when">2024 – Present</p>
+    </div>
+    <ul>
+      <li>Web apps, Shopify builds, backend APIs and AI automation for clients in Nigeria and Europe.</li>
+      <li>Built the Shopify store for einfach-etiketten.de, a German custom-label print company: product setup, ordering configuration and a custom price calculator.</li>
+    </ul>
+  </div>
+  <div class="item">
+    <div class="item-head">
+      <p><span class="item-title">Full Stack Developer</span> <span class="org">· Asoro Automotive</span></p>
+      <p class="when">Jan 2024 – Jul 2026</p>
+    </div>
+    <ul>
+      <li>Joined as an intern in March 2023.</li>
+      <li>Handled general fullstack development tasks across the company's applications.</li>
+    </ul>
+  </div>
+
+  <h2>Selected projects</h2>
+  <div class="item">
+    <div class="item-head">
+      <p><span class="item-title">PayTraka: E-invoicing Compliance SaaS</span> <span class="org">· Lead developer &amp; co-creator</span></p>
+      <p class="when"><a href="https://paytraka.com">paytraka.com</a></p>
+    </div>
+    <p>Lets Nigerian businesses issue invoices, receipts and credit/debit notes and submit them directly to NRS. IRN generation, payload mapping from ERPs, FIRS/NRS response handling, multi-company and branch support, KYC onboarding, Paystack subscriptions, Cloudflare R2 uploads and audit logging.</p>
+    <p class="stack">Node.js · Express · MySQL · React · TypeScript · ERPNext API · Paystack</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><p><span class="item-title">White-label ERP, CRM &amp; HRM Suite</span> <span class="org">· Multi-tenant SaaS, telecom</span></p></div>
+    <p>Customised and rebranded ERPNext into three products for a national telecom operator, deployed multi-tenant. Built a Node.js provisioning service for customer payments, subscriptions and automated tenant-site creation, plus a bidirectional ERP sync service with idempotency (SHA-256) and exponential-backoff retries.</p>
+    <p class="stack">ERPNext · Frappe · Python · Node.js · MySQL · Nginx</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><p><span class="item-title">Sage X3 E-invoicing Integration</span> <span class="org">· Production ERP</span></p></div>
+    <p>Integrated a client's production Sage X3 with NRS e-invoicing: custom fields for IRN/QR data, SOAP web-service pools, and invoice/credit/debit note print templates in Crystal Reports.</p>
+    <p class="stack">Sage X3 · SOAP · Crystal Reports · 4GL</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><p><span class="item-title">Sage 200 Evolution → NRS Integration &amp; Tracking Portal</span></p></div>
+    <p>Service that pulls invoices from Sage 200 Evolution and submits them to NRS, with a web portal to track every submission and its status.</p>
+    <p class="stack">Sage 200 Evolution · Node.js · REST APIs</p>
+  </div>
+  <div class="item">
+    <div class="item-head"><p><span class="item-title">Secure Payment Integration Middleware</span> <span class="org">· Enterprise client</span></p></div>
+    <p>Automates incoming customer payments into an enterprise client's Oracle Fusion finance system, with a monitoring dashboard.</p>
+    <p class="stack">Oracle Fusion · Node.js · Express · MySQL · React</p>
+  </div>
+
+  <h2>Skills</h2>
+  <dl class="skills">
+    <dt>Languages</dt><dd>Python, JavaScript, TypeScript, SQL</dd>
+    <dt>Backend</dt><dd>Node.js, Express, Django, Frappe Framework, REST &amp; SOAP APIs</dd>
+    <dt>Frontend</dt><dd>React, Next.js, Tailwind CSS</dd>
+    <dt>ERP</dt><dd>Sage X3 (certified developer), ERPNext, Sage 200 Evolution, Oracle Fusion (integrations), Crystal Reports</dd>
+    <dt>Data &amp; infra</dt><dd>MySQL, MongoDB, Nginx, Linux, Git, Cloudflare R2</dd>
+    <dt>AI &amp; automation</dt><dd>LLM APIs (Groq, Ollama), Claude, workflow automation</dd>
+  </dl>
+
+  <h2>Certification &amp; education</h2>
+  <div class="item">
+    <div class="item-head">
+      <p><span class="item-title">Sage X3 Certified Developer</span> <span class="org">· Sage University, passed the developer assessment with 87%</span></p>
+      <p class="when">Oct 2026</p>
+    </div>
+  </div>
+  <div class="item">
+    <div class="item-head">
+      <p><span class="item-title">B.Agric, Soil Science</span> <span class="org">· Second Class Upper, University of Benin</span></p>
+    </div>
+  </div>
+</body>
+</html>

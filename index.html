@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hycinth God'swill — Fullstack Developer · ERP Integration</title>
+    <meta name="description" content="Fullstack developer building ERP integrations, e-invoicing compliance, payment systems and AI automation. Sage X3 Certified Developer based in Lagos, Nigeria." />
+    <meta name="author" content="Hycinth God'swill" />
+    <meta name="theme-color" content="#f4f1ea" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)" />
+    <!-- shortcut: SITE_URL hardcoded in 4 tags below; replace if you deploy to a custom domain -->
+    <link rel="canonical" href="https://hycinth-godswill.vercel.app/" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hycinth-godswill.vercel.app/" />
+    <meta property="og:title" content="Hycinth God'swill — Fullstack Developer · ERP Integration" />
+    <meta property="og:description" content="I build the systems that connect businesses' ERPs to banks, tax authorities and the tools they run on, and automate the work in between." />
+    <meta property="og:image" content="https://hycinth-godswill.vercel.app/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Hycinth God'swill — Fullstack Developer · ERP Integration" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://hycinth-godswill.vercel.app/og.png" />
+
+    <script type="application/ld+json">
+      {"@context":"https://schema.org","@type":"Person","name":"Hycinth God'swill","jobTitle":"Fullstack Developer","worksFor":{"@type":"Organization","name":"Domain Plus International Limited"},"address":{"@type":"PostalAddress","addressLocality":"Lagos","addressCountry":"NG"},"sameAs":["https://www.linkedin.com/in/god-swill-hycinth-66387523b/","https://github.com/godswill9"]}
+    </script>
+    <!-- set theme before paint to avoid a flash -->
+    <script>
+      try {
+        const t = localStorage.getItem('theme')
+        if (t === 'dark' || (!t && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark')
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

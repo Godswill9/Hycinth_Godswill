@@ -1,0 +1,44 @@
+@import "@fontsource-variable/geist";
+@import "@fontsource-variable/newsreader";
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* semantic colours: utilities read these vars, so .dark only swaps values (no dark: variants in markup) */
+@theme {
+  --font-sans: "Geist Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Newsreader Variable", ui-serif, Georgia, serif;
+  --color-paper: #f4f1ea;
+  --color-surface: #fbfaf6;
+  --color-ink: #1b1915;
+  --color-ink-2: #5c574e;
+  --color-line: #ddd7cc;
+  --color-accent: #1d6b44;
+}
+
+@layer base {
+  .dark {
+    --color-paper: #131210;
+    --color-surface: #1b1a17;
+    --color-ink: #ebe6dc;
+    --color-ink-2: #a39d91;
+    --color-line: #2e2c27;
+    --color-accent: #7ccf9c;
+    color-scheme: dark;
+  }
+  html { @apply bg-paper text-ink antialiased; }
+  section[id] { scroll-margin-top: 4.5rem; }
+  @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+  ::selection { @apply bg-accent/25; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-accent; }
+}
+
+@layer components {
+  .btn {
+    @apply inline-flex items-center gap-2 rounded-md bg-ink px-5 py-2.5 text-sm font-medium text-paper transition hover:bg-accent;
+  }
+  .link {
+    @apply underline decoration-line decoration-1 underline-offset-4 transition hover:text-accent hover:decoration-accent;
+  }
+  .muted { @apply text-ink-2; }
+}
